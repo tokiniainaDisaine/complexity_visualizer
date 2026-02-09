@@ -1,9 +1,8 @@
 import io, base64
-import js
 import time
 import numpy as np
 import matplotlib
-matplotlib.use('TkAgg')  # interactive backend
+matplotlib.use('Agg')  # interactive backend
 import matplotlib.pyplot as plt
 from flask import Flask, render_template, request, jsonify
 
